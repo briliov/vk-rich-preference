@@ -1,20 +1,10 @@
 # VKRichPresence
 
 <!-- TECH_STACK:START layout="inline" -->
-<table>
-  <tr>
-    <td width="220"><b>Backend & Frameworks</b></td>
-    <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="220"><b>APIs & Integrations</b></td>
-    <td>
-      <a href="https://github.com/briliov?tab=repositories&topic=vk"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/vk.svg" alt="VK" vspace="4" hspace="3"></a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
+  <a href="https://github.com/briliov?tab=repositories&topic=vk"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/vk.svg" alt="VK" vspace="4" hspace="3"></a>
+</p>
 <!-- TECH_STACK:END -->
 
 ## About

@@ -1,5 +1,7 @@
 # VKRichPresence
-[![pypresence](https://img.shields.io/badge/pypresence-black.svg?style=for-the-badge&logo=vk&logoWidth=20&logoColor=white)](https://github.com/qwertyquerty/pypresence)
+
+<!-- TECH_STACK:START layout="inline" -->
+<!-- TECH_STACK:END -->
 
 ## About
 Application gives chance to show music from your status VK.
